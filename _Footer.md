@@ -1,0 +1,1 @@
+[配置插件 →](https://github.com/KomoriDev/nonebot-plugin-lxns-maimai/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E9%85%8D%E7%BD%AE)
